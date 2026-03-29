@@ -1,6 +1,6 @@
 # AIML_BYOP_25BCE10829
 
-# 🩺 Medical Expert System (Python)
+#  Medical Expert System (Python)
 
 > A rule-based Artificial Intelligence project that simulates a basic medical diagnosis system using Python.
 
@@ -41,14 +41,14 @@ It uses **rule-based reasoning (if-else logic)** to simulate decision-making.
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 * **Language:** Python
 * **Concepts:** Artificial Intelligence (Rule-Based Systems), Decision Logic
 
 ---
 
-## ⚙️ How It Works
+##  How It Works
 
 1. The system asks the user about symptoms
 2. User responds with "yes" or "no"
