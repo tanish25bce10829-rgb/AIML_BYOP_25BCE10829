@@ -58,23 +58,6 @@ It uses **rule-based reasoning (if-else logic)** to simulate decision-making.
 
 ---
 
-##  Installation & Usage
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/your-username/medical-expert-system.git
-cd medical-expert-system
-```
-
-### 2. Run the Program
-
-```bash
-python medical.py
-```
-
----
-
 ##  Sample Run
 
 ```id="1y3m8a"
